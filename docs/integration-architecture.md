@@ -1,4 +1,8 @@
-# Multi-Agent Knowledge and Communication Architecture
+# Mark A1
+
+> **Status: EXPERIMENTAL · UNSTABLE**
+>
+> This project is a work in progress. Features, integrations, workflows, and behavior may change without notice. Expect incomplete functionality and potential failures. Do not rely on it for critical workflows or sensitive data.
 
 ## Overview
 
